@@ -1,5 +1,7 @@
 # DIY Smart MDPS (SMDPS) CAN Interceptor — 2018 Kia Niro PHEV
 
+**[▶ Interactive wiring & hardware diagrams](https://adesas.github.io/smdps-tivac/)** · [Full build guide with photos](https://ladrefino101.com/blog/smdps-tivac.html)
+
 Standalone, interrupt-driven dual-CAN MITM bridge on a **TI EK-TM4C123GXL Tiva C LaunchPad** (`TM4C123GH6PM` @ 80 MHz) that bypasses the factory 32 mph steering lockout on a **2018 Kia Niro PHEV** running **sunnypilot** on a comma four.
 
 ## What It Does
